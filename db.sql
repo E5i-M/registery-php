@@ -7,3 +7,8 @@ CREATE TABLE users (
 );
 ALTER TABLE users
 ADD role ENUM('user','admin','mod') NOT NULL DEFAULT 'user';
+ALTER TABLE users
+ADD first_name VARCHAR(50) NOT NULL,
+ADD last_name VARCHAR(50) NOT NULL,
+ADD phone VARCHAR(20) NOT NULL;
+ALTER TABLE users ADD UNIQUE(phone);
